@@ -27,3 +27,11 @@ Thumbs.db
 
 # Data files (don't commit uploads)
 *.csv
+
+# Local environment credentials and generated Python artifacts
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
