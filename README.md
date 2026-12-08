@@ -49,8 +49,8 @@ Try it with one of the included datasets:
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/shfmzhr/handy.git
-cd handy
+git clone https://github.com/Muhammad-Usman55/HANDY.git
+cd HANDY
 ```
 
 ### 2. Install dependencies
@@ -122,3 +122,8 @@ handy/
 ## 📝 License
 
 MIT — feel free to fork and extend HANDY for your own data projects.
+
+
+## Data privacy and evaluation
+
+Use synthetic or appropriately authorized data for demonstrations. Do not upload confidential, medical, or personally identifying records to a public deployment. Reported sample-dataset scores are original project results and have not been independently reproduced. They do not establish production readiness or suitability for consequential decisions.
